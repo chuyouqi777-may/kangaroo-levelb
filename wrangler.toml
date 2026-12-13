@@ -10,4 +10,4 @@ ADMIN_EMAILS = "cswanghan@gmail.com"
 [[ d1_databases ]]
 binding = "DB"
 database_name = "kangaroo-users"
-database_id = "b344e14b-940f-49a2-a880-b47685e05d48"
+database_id = "1ee147f3-b2cb-4c3b-8bfa-e820c7ebcbd0"
